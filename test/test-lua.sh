@@ -36,6 +36,7 @@ SHDICT_ARGS=(
     "--shdict" "high_throughput_tracker 1M"
     "--shdict" "balancer_ewma_last_touched_at 1M"
     "--shdict" "balancer_ewma_locks 512k"
+    "--shdict" "arxignis_queue 1M"
     "./rootfs/etc/nginx/lua/test/run.lua"
 )
 
